@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "nbt2summon",
+  "version": "${version}",
+  "name": "NBT2Summon",
+  "description": "Client-side mod: saves the NBT of the mob, player, NPC or block you look at as ready /summon, /setblock, /give and /npc commands. Works in singleplayer and on servers without a server-side install. Passenger stacks, players as skinned mannequins, chests, eggs, spawners with settings, Citizens NPC export, and capturing opened containers without OP.",
+  "icon": "assets/nbt2summon/icon.png",
+  "authors": [
+    "Evrey"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.nbt2summon.Nbt2SummonMod"
+    ],
+    "modmenu": [
+      "com.example.nbt2summon.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.3 <26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
