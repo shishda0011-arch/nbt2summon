@@ -14,6 +14,11 @@
 
 Мод ставится только на клиент и работает в одиночной игре и на серверах. С правом на `/data` (OP) вы получаете полный NBT. Без него мод собирает всё, что видит клиент.
 
+## Скачивания
+
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/nbt2summon)
+- [Modrinth](https://modrinth.com/mod/nbt2summon)
+
 ## Установка
 
 1. Установите [Fabric Loader](https://fabricmc.net/use/) 0.19.0+ и [Fabric API](https://modrinth.com/mod/fabric-api).
