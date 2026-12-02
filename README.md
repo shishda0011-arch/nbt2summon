@@ -3,6 +3,7 @@
 **Minecraft 26.3.x · Fabric · клиентский мод** · [English version](README.en.md)
 
 [![CurseForge](https://img.shields.io/badge/CurseForge-NBT2Summon-f16436)](https://www.curseforge.com/minecraft/mc-mods/nbt2summon)
+[![Modrinth](https://img.shields.io/badge/Modrinth-NBT2Summon-1bd96a)](https://modrinth.com/mod/nbt2summon)
 ![Minecraft](https://img.shields.io/badge/Minecraft-26.3-62b47a)
 ![Loader](https://img.shields.io/badge/Loader-Fabric-e6bd5a)
 ![License](https://img.shields.io/badge/License-MIT-blue)
@@ -85,7 +86,7 @@
 
 Собрано для: 1.20.1, 1.21.1, 1.21.10, 1.21.11, 26.1, 26.2, 26.3.
 
-Список актуальных файлов и загрузок — на [CurseForge](https://www.curseforge.com/minecraft/mc-mods/nbt2summon).
+Список актуальных файлов — на [CurseForge](https://www.curseforge.com/minecraft/mc-mods/nbt2summon) и [Modrinth](https://modrinth.com/mod/nbt2summon).
 
 ## Сборка из исходников
 
