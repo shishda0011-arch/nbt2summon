@@ -14,7 +14,9 @@ Look at a mob, player, NPC or block, run a command, and get ready-to-use `/summo
 
 You only install it on the client, and it works in singleplayer and on servers. If you have `/data` permission (OP), you get the full NBT. Without it, the mod uses everything the client can see.
 
-## Downloads
+## Download
+- [GitHub Releases](https://github.com/shishda0011-arch/nbt2summon/releases) — a jar for every version.
+s
 
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/nbt2summon)
 - [Modrinth](https://modrinth.com/mod/nbt2summon)
