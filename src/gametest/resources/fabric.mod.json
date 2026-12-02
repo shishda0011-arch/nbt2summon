@@ -1,0 +1,3 @@
+{ "schemaVersion": 1, "id": "nbt2summon-gametest", "version": "1", "environment": "client",
+  "entrypoints": { "fabric-client-gametest": ["com.example.nbt2summon.Nbt2SummonClientTest"] },
+  "depends": { "nbt2summon": "*" } }
