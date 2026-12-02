@@ -15,6 +15,8 @@
 Мод ставится только на клиент и работает в одиночной игре и на серверах. С правом на `/data` (OP) вы получаете полный NBT. Без него мод собирает всё, что видит клиент.
 
 ## Скачивания
+- [GitHub Releases](https://github.com/shishda0011-arch/nbt2summon/releases) — jar для каждой версии.
+
 
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/nbt2summon)
 - [Modrinth](https://modrinth.com/mod/nbt2summon)
